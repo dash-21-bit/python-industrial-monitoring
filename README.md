@@ -3,7 +3,7 @@
 Simulates industrial sensor signals and implements alarm rules, logging, and reporting.
 Includes both a simple script version and a pro-grade version (logging, tests, Docker, CI).
 
-## What recruiters see
+## 
 - Industrial thinking (tags, thresholds, alarms)
 - Clean Python structure
 - Traceable logs (CSV)
